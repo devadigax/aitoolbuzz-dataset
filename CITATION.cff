@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "AIToolBuzz — 16,763 AI Tools (Complete Directory with Metadata)"
+message: "If you use this dataset, please cite it as below."
+year: 2025
+repository-code: "https://github.com/devadigax/aitoolbuzz-dataset"
+license: "CC-BY-4.0"
+version: "1.0"
+type: dataset
+url: "https://aitoolbuzz.com"
